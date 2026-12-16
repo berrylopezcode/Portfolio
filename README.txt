@@ -1,0 +1,1 @@
+Open index.html and gallery.html in the same folder. Edit each page separately, then export each public page and keep both exported files together. Upload both to GitHub Pages. Keep editable originals. Photos and resume are not preloaded. Desktop pointer effects are disabled on touch and reduced-motion devices.
